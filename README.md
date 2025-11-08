@@ -33,3 +33,12 @@ __pycache__/
 *.sqlite3
 /home/sohail/airflow/airflow.db
 logs/
+
+## 📸 Project Screenshots
+Here are some visuals from the Airflow ETL pipeline execution:
+
+- Airflow Dashboard
+- DAG Graph View
+- Task Logs (Transform Data)
+- Output CSV Result
+
